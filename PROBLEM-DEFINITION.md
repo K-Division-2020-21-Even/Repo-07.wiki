@@ -31,3 +31,6 @@
 |2.|semi automatic|
 |3.|for long hours|
 |4.|rotating parts of the design to create illusion |
+
+### problem definition version 1.1 :
+Design a model that serves as a show piece which is semiautomatic should work for long hours by rotating the parts of the design to create illusion .
