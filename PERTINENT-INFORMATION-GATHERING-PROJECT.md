@@ -1,4 +1,4 @@
-KINETIC SCULPTURE
+# KINETIC SCULPTURE
 The sculpture in which movement is a basic element.
 It is used as a show piece or Decorative. It makes illusion which attracts the people.
 The numerous varieties of the include sculptures whose components are move by air currents , by water ,by magnetism ,the electromechanical devices , or participation of the spectator himself.
