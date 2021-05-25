@@ -22,7 +22,7 @@
 |18.|should the project be child safe ?|yes| Constraint|
 |19.|should the model be mechatronic model ?|yes| Objective|
 
-## 1.3 Identifying clients Functions 
+## 1.2 Identifying clients Functions 
 ### prepare the list of identified design function
 
 |sl no.| Functions |
@@ -34,3 +34,19 @@
 
 ### problem definition version 1.1 :
 Design a model that serves as a show piece which is semiautomatic should work for long hours by rotating the parts of the design to create illusion .
+
+## 1.3 Identifying the constraints
+### prepare the list of identified design constraints
+
+|sl no.| constraints |
+|------|-----------|
+|1.|should not exceed 3000|
+|2.|should not exceed 1.5 kg|
+|3.|2ft*2ft*2ft|
+|4.|within 80 days
+|5.|40 cm radius|
+
+### problem definition version 1.2 :
+Design a model that serves as a show piece which is semiautomatic should work for long hours by rotating the parts of the design to create illusion .
+the model should exceed the cost of 3000 Rs and should weigh above 1.5 kg dimension should 2ft*2ft*2ft and size is 40 cm radius should complete within 80 days
+
