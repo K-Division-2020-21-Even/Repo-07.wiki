@@ -1,4 +1,3 @@
-Welcome to the Repo-07 wiki!
 ## TEAM INFORMATION:
 
 |SR NO.|NAME|USN|
