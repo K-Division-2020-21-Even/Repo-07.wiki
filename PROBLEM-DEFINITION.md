@@ -5,3 +5,19 @@
  |1.|what should be the purpose of the design?|show piece| Function| 
   |2.|What shape would you prefer?| circular|  Objective |
  |3.| what design you want?| floral| Objective|
+ |4.|How much is your budget?|should not exceed 3000|Constraint|
+|5.|would you prefer semi-automatic or 100% automatic?|semi automatic| Function|
+|6.|For how long do you expect it to work ?|for long hours| Function|
+|7.|what can be the maximum weight of it?|should not exceed 1.5 kg| Constraint|
+|8.|Would you go for portable or it has to be fixed?|portable| Objective|
+|9.|what are dimensions of the design?|2ft*2ft*2ft|Constraint|
+|10.|is the model is user friendly?|it should be user friendly| Objective|
+|11.|what are  your expectations ?|model should low cost and attractive and user friendly| Objective|
+|12.|how should be surfaces and the edges ?| it should be smooth  |Objective|
+|13.|what are your expectation ?|rotating parts of the design to create illusion| Function|
+|14.|By what time you want it to be completed?|within 80 days| Constraint|
+|15.|what should be the size ?|40 cm radius| Constraint|
+|16.|what would you prefer wall hanging of stand type model ?|wall hanging| Objective|
+|17.|what would be the main benefit of model?|illusions and attracting models| Objective|
+|18.|should the project be child safe ?|yes| Constraint|
+|19.|should the model be mechatronic model ?|yes| Objective|
