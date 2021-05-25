@@ -26,6 +26,7 @@
 _ prepare the list of identified design function_
 
 |sl no.| Functions |
+|------|-----------|
 |1.|show piece|
 |2.|semi automatic|
 |3.|for long hours|
