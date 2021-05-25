@@ -21,3 +21,12 @@
 |17.|what would be the main benefit of model?|illusions and attracting models| Objective|
 |18.|should the project be child safe ?|yes| Constraint|
 |19.|should the model be mechatronic model ?|yes| Objective|
+
+## 1.3 Identifying clients Functions 
+_ prepare the list of identified design function_
+
+|sl no.| Functions |
+|1.|show piece|
+|2.|semi automatic|
+|3.|for long hours|
+|4.|rotating parts of the design to create illusion |
