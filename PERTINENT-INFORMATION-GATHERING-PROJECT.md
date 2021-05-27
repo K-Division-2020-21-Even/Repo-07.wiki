@@ -31,7 +31,10 @@ Here are some PHANTASMAGORICAL kinetic sculpture(art) -
 Wooden machines , Ruler , Tape , Tools , Penny or metal washer , Bolts or hex nuts , Small toys or blocks , Shapes cut from paper or cardboard ; Material to connect our sculpture object together such as: Yarn or string ,Twist ties or thin wire , Springs ; other : Scissors, Rotation devices such as electric motor
 
 ## SOURCES REFERED 
-https://themadmuseum.co.uk/history-of-kinetic-art/
+https://themadmuseum.co.uk/history-of-kinetic-art/  
+https://www.thecoolist.com/incredible-kinetic-sculptures/  
+https://www.youtube.com/    
+https://www.britannica.com 
 
 
 
