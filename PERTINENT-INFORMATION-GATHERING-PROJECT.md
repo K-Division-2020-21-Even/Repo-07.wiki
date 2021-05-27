@@ -33,7 +33,7 @@ Here are some PHANTASMAGORICAL kinetic sculpture(art) -
 ## MATERIAL REQUIRED FOR THE CONSTRUCTION OF THESE AMAZING PEICE OF ART
 Wooden machines , Ruler , Tape , Tools , Penny or metal washer , Bolts or hex nuts , Small toys or blocks , Shapes cut from paper or cardboard ; Material to connect our sculpture object together such as: Yarn or string ,Twist ties or thin wire , Springs ; other : Scissors, Rotation devices such as electric motor
 
-## SOURCES REFERED 
+## SOURCES REFERRED 
 1. https://themadmuseum.co.uk/history-of-kinetic-art/  
 1. https://www.thecoolist.com/incredible-kinetic-sculptures/  
 1. https://www.youtube.com/    
