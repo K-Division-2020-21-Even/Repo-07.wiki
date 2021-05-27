@@ -7,7 +7,10 @@ The aim of most kinetic sculptors is to make movement itself an integral part of
 
 ## HISTORY OF KINETIC ART (SCULPTURE)
 Kinetic art has its origins in famous artists from the late 19th Century such as Claude Monet, Edouard Manet and Edgar Degas. The 1920's through to the 1960s saw experiments with mobiles and new forms of sculpture, with one of the most prominent figures in the field at the time being Alexander Calder.
-Kinetic artists utilised mechanical or natural motion to bring about a new relationship between art and technology, inspired heavily by the “Dada” art movement, breaking with conventions of traditional static artwork.
+Kinetic artists utilised mechanical or natural motion to bring about a new relationship between art and technology, inspired heavily by the “Dada” art movement, breaking with conventions of traditional static artwork. Fine artists became interested in movement toward the end of the nineteenth century when photography began to reveal the secret appearance of objects in motion. It wasn’t until the twentieth century, however, that artists began to make works that incorporated real motion. 
+
+## MECHANISM BEHIND KINETIC SCULPTURE
+The Russian artist Naum Gabo (1890–1977) is generally thought to have made the first kinetic sculpture, Standing Wave, in 1920. This consists of a single piece of metal placed vertically and made to oscillate by a mechanism in its base. The resulting waveform encloses a three-dimensional space. Kinematics has accompanied architecture from its beginning and is strongly associated with its evolution. Kinetic energy is energy of motion. Likewise, kinetic sculpture contains moving parts and/or relies upon motion for its effect. If you've ever seen a kinetic sculpture, you know how mesmerizing they can be. As the motion of the sculpture repeats or transforms, its overall impression can by almost hypnotic. Over the centuries, it has changed form and function. 
 
 ## WHY KINETIC ART?
 This order for an art movement to generate excitement and earn intellectual credence. Kinetic art has a fascination with motion which potentially can encompass a wide spectrum of modern and contemporary art from Impressionism onwards.
