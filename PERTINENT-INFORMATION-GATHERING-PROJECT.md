@@ -16,10 +16,14 @@ Artist: Marcel Duchamp.
 Some famous kinetic sculpture(art) are -
 * Sisyphus from Lego by Jason Allemann      
       [Sisyphus](https://youtu.be/pKrHTYqm8pw)
-* Colibri by Derek Hugger
-* Magnetic by Libor Sošták
-* Anamorphic Lego Clock by fastythefastcat
-* Bussola by Jennifer Townley
+* Colibri by Derek Hugger   
+        [Colibri](https://youtu.be/1scj5sotD-E)
+* Magnetic by Libor Sošták    
+       [Magnetic ](https://youtu.be/-92BsFhyMxo)
+* Anamorphic Lego Clock by fastythefastcat  
+      [Anamorphic Lego Clock](https://youtu.be/JxIkXt8JIg8)
+* Bussola by Jennifer Townley   
+      [Bussola](https://vimeo.com/93011435)
 * Kinetic Rain
 
 
