@@ -7,6 +7,7 @@ The aim of most kinetic sculptors is to make movement itself an integral part of
 
 ## HISTORY OF KINETIC ART (SCULPTURE)
 Kinetic art has its origins in famous artists from the late 19th Century such as Claude Monet, Edouard Manet and Edgar Degas. The 1920's through to the 1960s saw experiments with mobiles and new forms of sculpture, with one of the most prominent figures in the field at the time being Alexander Calder.
+Kinetic artists utilised mechanical or natural motion to bring about a new relationship between art and technology, inspired heavily by the “Dada” art movement, breaking with conventions of traditional static artwork.
 
 ## WHY KINETIC ART?
 This order for an art movement to generate excitement and earn intellectual credence. Kinetic art has a fascination with motion which potentially can encompass a wide spectrum of modern and contemporary art from Impressionism onwards.
@@ -14,7 +15,7 @@ The Kinetic art movement offered the revolutionary notion of works of art which 
 
 
 ## FASCINATING ART WORK🙌🏻
-Here are some famous and fascinating kinetic sculpture(art) -
+Here are some PHANTASMAGORICAL kinetic sculpture(art) -
 * Sisyphus from Lego by Jason Allemann      
       [Sisyphus](https://youtu.be/pKrHTYqm8pw)
 * Colibri by Derek Hugger   
@@ -26,7 +27,11 @@ Here are some famous and fascinating kinetic sculpture(art) -
 * Bussola by Jennifer Townley   
       [Bussola](https://vimeo.com/93011435)
 
-##
+## MATERIAL REQUIRED FOR THE CONSTRUCTION OF THESE AMAZING PEICE OF ART
+Wooden machines , Ruler , Tape , Tools , Penny or metal washer , Bolts or hex nuts , Small toys or blocks , Shapes cut from paper or cardboard ; Material to connect our sculpture object together such as: Yarn or string ,Twist ties or thin wire , Springs ; other : Scissors, Rotation devices such as electric motor
+
+## SOURCES REFERED 
+https://themadmuseum.co.uk/history-of-kinetic-art/
 
 
 
