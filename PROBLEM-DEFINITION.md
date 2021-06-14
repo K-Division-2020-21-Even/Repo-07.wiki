@@ -14,7 +14,7 @@
 |10.|is the model is user friendly?|it should be user friendly| Objective|
 |11.|what are  your expectations ?|model should low cost and attractive and user friendly| Objective|
 |12.|how should be surfaces and the edges ?|it should be smooth  |Objective|
-|13.|what are your expectation ?|rotating parts of the design to create illusion| Function|
+|13.|what extra features required ?|rotating parts of the design to create illusion| Function|
 |14.|By what time you want it to be completed?|within 80 days| Constraint|
 |15.|what should be the size ?|40 cm radius| Constraint|
 |16.|what would you prefer wall hanging of stand type model ?|wall hanging| Objective|
