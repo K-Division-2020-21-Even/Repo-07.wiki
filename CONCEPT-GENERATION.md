@@ -1,4 +1,4 @@
-ESTABLISHING THE FUNCTION
+## **ESTABLISHING THE FUNCTION**
 |S NO.|ESTABLISHING FUNTION|
 |------|--------------------|
 |1.|Movement|
@@ -14,5 +14,7 @@ ESTABLISHING THE FUNCTION
 |11.|The rings should not collide|
 |12.|It rotates in opposite directions|
 
+## **FUNCTION TREE**
 
+![functiongraph](https://user-images.githubusercontent.com/83585995/121916424-bf45cd80-cd51-11eb-86f3-968ea3c3d3cd.png)
 
