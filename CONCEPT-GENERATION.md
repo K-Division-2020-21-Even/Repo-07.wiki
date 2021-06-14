@@ -15,5 +15,4 @@ ESTABLISHING THE FUNCTION
 |12.|It rotates in opposite directions|
 
 
-https://psg4-broadcast.officeapps.live.com/m/Broadcast.aspx?Fi=1998872e99ac5aa5%5Fe8c22321%2D5e04%2D4eb9%2Da437%2D412ed0f2baad%2Edocx
 
