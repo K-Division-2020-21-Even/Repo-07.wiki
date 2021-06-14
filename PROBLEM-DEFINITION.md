@@ -48,7 +48,7 @@ Design a model that serves as a show piece which is semiautomatic should work fo
 
 ### problem definition version 1.2 :
 Design a model that serves as a show piece which is semiautomatic should work for long hours by rotating the parts of the design to create illusion .
-the model should exceed the cost of 3000 Rs and should weigh above 1.5 kg dimension should 2ft*2ft*2ft and size is 40 cm radius should complete within 80 days
+the model should not exceed the cost of 3000 Rs and should weigh above 1.5 kg dimension should 2ft*2ft*2ft and size is 40 cm radius should complete within 80 days
 
 ## 1.3 Identifying the objectives
 ### prepare the list of identified design objectives
