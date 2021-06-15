@@ -33,7 +33,9 @@ Here are some PHANTASMAGORICAL kinetic sculpture(art) -
        [Magnetic ](https://youtu.be/-92BsFhyMxo)    
     ![MAGNETICSUSPENDEDLIGHTS](https://user-images.githubusercontent.com/83585995/122048414-d7bff180-cdfe-11eb-9e22-004330d7712e.jpg)
 * Anamorphic Lego Clock by fastythefastcat  
-      [Anamorphic Lego Clock](https://youtu.be/JxIkXt8JIg8)
+      [Anamorphic Lego Clock](https://youtu.be/JxIkXt8JIg8)    
+    ![FATTESTCAT](https://user-images.githubusercontent.com/83585995/122048689-3be2b580-cdff-11eb-9afe-bd7a7761a827.jpg)
+
 * Bussola by Jennifer Townley   
       [Bussola](https://vimeo.com/93011435)
 
