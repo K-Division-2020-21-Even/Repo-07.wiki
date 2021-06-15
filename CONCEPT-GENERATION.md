@@ -16,5 +16,8 @@
 
 ## **FUNCTION TREE**
 
-![functiongraph](https://user-images.githubusercontent.com/83585995/121916424-bf45cd80-cd51-11eb-86f3-968ea3c3d3cd.png)
+![functiongraph](https://user-images.githubusercontent.com/83585995/121916424-bf45cd80-cd51-11eb-86f3-968ea3c3d3cd.png)  
+
+## **MORPHOLOGICAL CHART**
+
 
