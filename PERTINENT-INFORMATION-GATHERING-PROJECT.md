@@ -1,5 +1,5 @@
-# Kinetic sculpture
-## WHAT IS KINETIC SCULPTURE?
+# **Kinetic sculpture**
+## **WHAT IS KINETIC SCULPTURE?**
 
 Kinetic sculpture, a sculpture in which movement (as of a motor-driven part or a changing electronic image) is a basic element.
 
@@ -19,8 +19,8 @@ The Kinetic art movement offered the revolutionary notion of works of art which 
 
 
 ## FASCINATING ART WORK🙌🏻
-Here are some PHANTASMAGORICAL kinetic sculpture(art) -
-* Sisyphus from Lego by Jason Allemann      
+_Here are some PHANTASMAGORICAL kinetic sculpture(art) -_
+* Sisyphus from Lego by Jason Allemann    
       [Sisyphus](https://youtu.be/pKrHTYqm8pw)   
      ![SISYPHUS](https://user-images.githubusercontent.com/83585995/122044446-2323d100-cdfa-11eb-9262-83d6c281f061.jpg)
  
@@ -37,7 +37,9 @@ Here are some PHANTASMAGORICAL kinetic sculpture(art) -
     ![FATTESTCAT](https://user-images.githubusercontent.com/83585995/122048689-3be2b580-cdff-11eb-9afe-bd7a7761a827.jpg)
 
 * Bussola by Jennifer Townley   
-      [Bussola](https://vimeo.com/93011435)
+      [Bussola](https://vimeo.com/93011435)   
+    ![BUSSOLA](https://user-images.githubusercontent.com/83585995/122048917-7b110680-cdff-11eb-9c95-f3e2ba545acd.jpg)
+
 
 ## MATERIAL REQUIRED FOR THE CONSTRUCTION OF THESE AMAZING PEICE OF ART
 Wooden machines , Ruler , Tape , Tools , Penny or metal washer , Bolts or hex nuts , Small toys or blocks , Shapes cut from paper or cardboard ; Material to connect our sculpture object together such as: Yarn or string ,Twist ties or thin wire , Springs ; other : Scissors, Rotation devices such as electric motor
