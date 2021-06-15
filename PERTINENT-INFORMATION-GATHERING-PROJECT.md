@@ -22,6 +22,9 @@ The Kinetic art movement offered the revolutionary notion of works of art which 
 Here are some PHANTASMAGORICAL kinetic sculpture(art) -
 * Sisyphus from Lego by Jason Allemann      
       [Sisyphus](https://youtu.be/pKrHTYqm8pw)
+ 
+   
+![SISYPHUS](https://user-images.githubusercontent.com/83585995/122044446-2323d100-cdfa-11eb-9262-83d6c281f061.jpg)
 * Colibri by Derek Hugger   
         [Colibri](https://youtu.be/1scj5sotD-E)
 * Magnetic by Libor Sošták    
