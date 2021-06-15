@@ -54,3 +54,5 @@
 ### Design 1 :- 
 
 ![design 1](https://user-images.githubusercontent.com/83634611/122061208-eeb91080-ce0b-11eb-9636-f7c14315cd2a.jpg)
+### Design 2 :- 
+![design 2](https://user-images.githubusercontent.com/83634611/122061861-89195400-ce0c-11eb-9ad5-16f40670d255.jpg)
