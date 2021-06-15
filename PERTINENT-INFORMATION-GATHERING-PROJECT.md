@@ -30,7 +30,8 @@ Here are some PHANTASMAGORICAL kinetic sculpture(art) -
         [Colibri](https://youtu.be/1scj5sotD-E)      
     ![colibri](https://user-images.githubusercontent.com/83585995/122046075-1607e180-cdfc-11eb-83d2-cab9436fc4a7.jpg)
 * Magnetic by Libor Sošták    
-       [Magnetic ](https://youtu.be/-92BsFhyMxo)
+       [Magnetic ](https://youtu.be/-92BsFhyMxo)    
+    ![MAGNETICSUSPENDEDLIGHTS](https://user-images.githubusercontent.com/83585995/122048414-d7bff180-cdfe-11eb-9e22-004330d7712e.jpg)
 * Anamorphic Lego Clock by fastythefastcat  
       [Anamorphic Lego Clock](https://youtu.be/JxIkXt8JIg8)
 * Bussola by Jennifer Townley   
