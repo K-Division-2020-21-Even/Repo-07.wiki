@@ -17,6 +17,8 @@ Kinetic artists utilised mechanical or natural motion to bring about a new relat
 ## MECHANISM BEHIND KINETIC SCULPTURE
 The Russian artist Naum Gabo (1890–1977) is generally thought to have made the first kinetic sculpture, Standing Wave, in 1920. This consists of a single piece of metal placed vertically and made to oscillate by a mechanism in its base. The resulting waveform encloses a three-dimensional space. Kinematics has accompanied architecture from its beginning and is strongly associated with its evolution. Kinetic energy is energy of motion. Likewise, kinetic sculpture contains moving parts and/or relies upon motion for its effect. If you've ever seen a kinetic sculpture, you know how mesmerizing they can be. As the motion of the sculpture repeats or transforms, its overall impression can by almost hypnotic. Over the centuries, it has changed form and function. 
 
+![The-Geared-Head-of-Feelings-Arduino-Print](https://user-images.githubusercontent.com/83634611/122064729-fded8d80-ce0e-11eb-8c03-c7457cd9b441.png)
+
 ## WHY KINETIC ART?
 This order for an art movement to generate excitement and earn intellectual credence. Kinetic art has a fascination with motion which potentially can encompass a wide spectrum of modern and contemporary art from Impressionism onwards.
 The Kinetic art movement offered the revolutionary notion of works of art which extended in time as well as space, where viewing and perception were also contingent on the unfolding of motion or an action over time or within a cycle. 
