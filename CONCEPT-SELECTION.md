@@ -25,28 +25,28 @@
 
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |----------|---------|---------------|-----------------------|
-|1.|SAFETY|(+)|
-||EASE OF USE|(++)|
-||PORTABILITY|(+)|
-||USE OF STANDARD PARTS|(+)|
-||COST|(-)|
+|1.|SAFETY|(+)|No sharp and harmful device used|
+||EASE OF USE|(++)|Usage of simple mechanism|
+||PORTABILITY|(+)|Easy to carry because of less weight|
+||USE OF STANDARD PARTS|(+)|Usage of the standard parts in design|
+||COST|(-)|A bit costly because of standard parts that are being used|
 ||
-|2.|SAFETY|DATUM|
-||EASE OF USE|DATUM|
-||PORTABILITY|DATUM|
-||USE OF STANDARD PARTS|DATUM|
-||COST|DATUM|
+|2.|SAFETY|DATUM|not safe due use of belts for rotation |
+||EASE OF USE|DATUM| easy to use due simple mechanism|
+||PORTABILITY|DATUM| Little tough to carry since it is large |
+||USE OF STANDARD PARTS|DATUM| Usage of standard parts in design|
+||COST|DATUM| Low cost|
 ||
-|3.|SAFETY|(-)|
-||EASE OF USE|(+)|
-||PORTABILITY|(-)|
-||USE OF STANDARS PARTS|(+)|
-||COST|(-)|
+|3.|SAFETY|(-)|It is not much safety due to sharp edges|
+||EASE OF USE|(+)|very easy to use without any stress|
+||PORTABILITY|(-)|Because of large size difficult to carry|
+||USE OF STANDARS PARTS|(+)|Usage of standard parts required|
+||COST|(-)|since the parts required are high it is costly|
 ||
-|4.|SAFETY|(-)|
-||EASE OF USE|(+)|
-||PORTABILITY|(+)|
-||USE OF STANDARD PARTS|(+)|
-||COST|(-)|
+|4.|SAFETY|(-)|not much safer due to use of magnet|
+||EASE OF USE|(+)|easy to use |
+||PORTABILITY|(+)|easy to carry due to less weight|
+||USE OF STANDARD PARTS|(+)|since the standard parts like gears and blinking lights are used|
+||COST|(-)|costly due standard components are used|
 
 ## SELECTED DESIGN: 
