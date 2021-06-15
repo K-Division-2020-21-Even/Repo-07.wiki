@@ -50,7 +50,7 @@
 ||COST|(-)|costly due standard components are used|
 
 ## SELECTED DESIGN: 
-  
-    ### Design 1 :- 
+##  The finalized design is design: 1
+ 
 
 ![design 1](https://user-images.githubusercontent.com/83634611/122061208-eeb91080-ce0b-11eb-9636-f7c14315cd2a.jpg)
