@@ -59,10 +59,10 @@
 
 ![design 2](https://user-images.githubusercontent.com/83634611/122061861-89195400-ce0c-11eb-9ad5-16f40670d255.jpg)
 
-### Design :- 
+### Design 3 :- 
 
 ![design 3](https://user-images.githubusercontent.com/83634611/122062597-2e342c80-ce0d-11eb-8b58-cd18d55a1d1b.jpg)
 
-###Design 5 :- 
+### Design 5 :- 
 
 ![design 4](https://user-images.githubusercontent.com/83634611/122062969-80754d80-ce0d-11eb-9d20-3dfc14132769.jpeg)
