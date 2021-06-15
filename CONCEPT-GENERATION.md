@@ -18,6 +18,8 @@
 
 ![functiongraph](https://user-images.githubusercontent.com/83585995/121916424-bf45cd80-cd51-11eb-86f3-968ea3c3d3cd.png)  
 
-## **MORPHOLOGICAL CHART**
+## **ESTABLISHING THE MEANS:**
+## **MORPHOLOGICAL CHART**  
+![MORPHO](https://user-images.githubusercontent.com/83585995/122064652-ef06db00-ce0e-11eb-8531-9808647b19ae.png)
 
 
