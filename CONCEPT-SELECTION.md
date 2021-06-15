@@ -61,4 +61,4 @@
 
 ### Design :- 
 
-![design 3](https://user-images.githubusercontent.com/83634611/122062289-ea412780-ce0c-11eb-9d3d-ed5b46224087.jpg)
+![design 3](https://user-images.githubusercontent.com/83634611/122062597-2e342c80-ce0d-11eb-8b58-cd18d55a1d1b.jpg)
