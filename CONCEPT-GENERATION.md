@@ -20,6 +20,9 @@
 
 ## **ESTABLISHING THE MEANS:**
 ## **MORPHOLOGICAL CHART**  
-![MORPHO](https://user-images.githubusercontent.com/83585995/122064652-ef06db00-ce0e-11eb-8531-9808647b19ae.png)
+![MORPHO](https://user-images.githubusercontent.com/83585995/122064652-ef06db00-ce0e-11eb-8531-9808647b19ae.png) 
+
+## CONCEPTUAL DESIGNS:
+ 
 
 
