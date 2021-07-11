@@ -10,16 +10,8 @@
 ### 3.)CIRCUIT DIAGRAM    
 ![ss1 circuit](https://user-images.githubusercontent.com/83585995/124090631-a38d3780-da72-11eb-916a-968f47bc8332.jpg)
 
-### 4.) BILL OF MATERIAL
-
-|sl no. | part name | material with which the material is made up of | description about part | quantity |
-|-------|-----------|---------------------------------|---------|--------|
-|1.|switch cabinet| plastic| 20 cm long 13 cm width and 2cm thick|1| 
-|2.|switch button | plastic| 15 cm 9 cm width |1|
-|3.|resistor|carbon| 1 k ohms 10% tollerance| 1 |
-|4.|screws|steel||4|
-|5.|diode|silicon|electronic component | 1|
-
+### 4.) BILL OF MATERIAL 
+![BOM1](https://user-images.githubusercontent.com/83585995/125188216-a2b58c00-e250-11eb-900f-2e660b74b48b.png)
 
 ## SUB-SYSTEM:2
 ## DIRECTION/MOVEMENT OF ELEMENTS  
@@ -38,7 +30,7 @@
 ### 3.)CIRCUIT DIAGRAM    
 ![movement dccircuit](https://user-images.githubusercontent.com/83585995/124144269-7019cf80-daa9-11eb-9925-bf3e4922016f.png)
 ### 4.) BILL OF MATERIAL  
-![bom movement](https://user-images.githubusercontent.com/83585995/124102971-76df1d00-da7e-11eb-92c7-5c103ea7028b.png)
+![BOM2](https://user-images.githubusercontent.com/83585995/125188242-c37de180-e250-11eb-8853-deaf42d8855c.png)
 
 ***
 
@@ -53,7 +45,8 @@
 
 ### -> Stick   
 
-![stick final](https://user-images.githubusercontent.com/83585995/124147885-be7c9d80-daac-11eb-9dad-b53921ac1150.png)
+![STICK](https://user-images.githubusercontent.com/83585995/125188265-e90aeb00-e250-11eb-9e43-7c5d4eaf874a.png)
+
 
 ### 2.) FLOWCHART   
 ![flow](https://user-images.githubusercontent.com/83585995/124020001-5e7feb80-da07-11eb-8407-48cd8cfb7fc7.png)   
@@ -61,15 +54,7 @@
 ### 3.)CIRCUIT DIAGRAM    
 ![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)
 
-### 4.) BILL OF MATERIAL
+### 4.) BILL OF MATERIAL 
+![bom3](https://user-images.githubusercontent.com/83585995/125188293-fde77e80-e250-11eb-9ea4-2f67dfdaebe7.png)
 
-|sl no.| part name |material with which the material is made up of | description about part | quantity |
-|-------|-----------|---------------------------------|---------|--------|
-|1.|dc motor | | 12V 10 RPM | 1|
-|2.|ressistors| carbon | 1 k ohms 10% tolerance | 4 |
-|3.|potentiometer | graphite | elecroni device | 1 |
-|4.| wires  | copper | insulated wires coated with plastic | many |
-|5.| bread board | white plastic | 170 points bread board | 1 |
-|6.| arduino uno | | ATMega328| 1|
-|7.| push buttons | plastic or metal | controlling the speed | 2| 
 
