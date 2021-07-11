@@ -36,12 +36,7 @@
 
 ## SUB-SYSTEM:3
 ## CONTROLLING THE SPEED
-### 1.)MODEL   
-
-### -> Remote Control  
-
-![remote](https://user-images.githubusercontent.com/83585995/124019239-7145f080-da06-11eb-8042-946a5aaa5c60.png)  
-
+### 1.)MODEL    
 
 ### -> Stick   
 
