@@ -1,4 +1,15 @@
-## 1.) **3-D MODELING**
+## 1.) **3-D MODELING**  
+### FRONT VIEW:  
+
+![front view](https://user-images.githubusercontent.com/83585995/125199652-d14d5a00-e284-11eb-8c4f-9d88e05e50de.png)   
+
+### BACK VIEW:  
+
+![back view](https://user-images.githubusercontent.com/83585995/125199664-dd391c00-e284-11eb-9763-f14a392772b2.png)  
+###SIDE VIEW:  
+
+![side view](https://user-images.githubusercontent.com/83585995/125199671-e0cca300-e284-11eb-94d5-97f2754d5e76.png)
+
 
 ## 2.) **FLOWCHART**  
 ![INTEGRATED FLOW 1](https://user-images.githubusercontent.com/83585995/124727943-cdd86c80-df2c-11eb-81ed-e90c1a4eb464.png)
