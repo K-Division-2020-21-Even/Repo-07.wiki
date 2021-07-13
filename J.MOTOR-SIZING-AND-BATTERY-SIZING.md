@@ -24,16 +24,17 @@
 ***
 
 ## Torque = Force x Perpendicular distance
-* D = 
-* D/2 =
+* D = 163.599 mm
+* D/2 =81.7995 mm
 * Torque = F x D/2
-* Torque = 
+* Torque = 12.5048 X 81.7995
+* Torque = 1022.89 Nmm = 1.02289 Nm.
 
 ***
 
 ## Power = (2 x pi x N x Torque) / 60
-* Power = (2 x 3.14 x  x )/60
-* Power = 
+* Power = (2 x 3.14 x 100 x 1.02289 )/60
+* Power = 10.713 Watts
 
 ***
 
@@ -48,5 +49,5 @@
 ***
 
 ## Factor of Safety (FOC) = 1.2
-## Total current at 12V = 
-## So the Adapter we choose will be of 
+## Total current at 12V = 360
+## So the Adapter we choose will be of 12V and 1A 
