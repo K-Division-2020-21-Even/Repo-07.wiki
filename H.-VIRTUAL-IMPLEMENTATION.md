@@ -38,11 +38,10 @@
 ### 3.)CIRCUIT DIAGRAM    
 ![movement dccircuit](https://user-images.githubusercontent.com/83585995/124144269-7019cf80-daa9-11eb-9925-bf3e4922016f.png)   
 ### 4.) ELECTRONIC COMPONENTS    
-### -> Breadboard    
-
-![bread](https://user-images.githubusercontent.com/83585995/125558331-e070f447-862b-4a5d-a036-93f9a7fda487.png)
-
-
+### -> Breadboard      
+![bread](https://user-images.githubusercontent.com/83585995/125558331-e070f447-862b-4a5d-a036-93f9a7fda487.png)  
+### ->Transistor  
+![transistor](https://user-images.githubusercontent.com/83585995/125559506-fbed6f13-50f7-49cc-b3f8-29c9613e3301.png)
 
 ### 5.) BILL OF MATERIAL  
 ![BOM2](https://user-images.githubusercontent.com/83585995/125188242-c37de180-e250-11eb-8853-deaf42d8855c.png)
