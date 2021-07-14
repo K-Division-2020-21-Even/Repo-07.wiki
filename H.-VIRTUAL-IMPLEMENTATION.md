@@ -29,7 +29,7 @@
 ### ->Pattern 1  
 ![pattern1](https://user-images.githubusercontent.com/83585995/124101668-39c65b00-da7d-11eb-97cd-1e33845c8a18.png)  
 ### ->Pattern 2  
-![pattern2](https://user-images.githubusercontent.com/83585995/124139032-d94b1400-daa4-11eb-9b84-026c1ae5aade.png)
+![pattern2](https://user-images.githubusercontent.com/83585995/124139032-d94b1400-daa4-11eb-9b84-026c1ae5aade.png)  
 
 ### 2.)FLOWCHART    
 ![flow1](https://user-images.githubusercontent.com/83585995/124102422-fb7d6b80-da7d-11eb-836b-8b87ef0e22a8.png)
@@ -57,7 +57,10 @@
 
 ### -> Stick   
 
-![STICK](https://user-images.githubusercontent.com/83585995/125188265-e90aeb00-e250-11eb-9e43-7c5d4eaf874a.png)
+![STICK](https://user-images.githubusercontent.com/83585995/125188265-e90aeb00-e250-11eb-9e43-7c5d4eaf874a.png)  
+### -> DC Motor
+![dc motor](https://user-images.githubusercontent.com/83585995/125562980-732bf6df-c64f-4e88-aec9-f2ebcc9a4bd0.png)
+
 
 
 ### 2.) FLOWCHART   
