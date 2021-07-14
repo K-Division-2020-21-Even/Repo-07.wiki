@@ -41,7 +41,10 @@
 ### -> Breadboard      
 ![bread](https://user-images.githubusercontent.com/83585995/125558331-e070f447-862b-4a5d-a036-93f9a7fda487.png)  
 ### ->Transistor  
-![transistor](https://user-images.githubusercontent.com/83585995/125559506-fbed6f13-50f7-49cc-b3f8-29c9613e3301.png)
+![transistor](https://user-images.githubusercontent.com/83585995/125559506-fbed6f13-50f7-49cc-b3f8-29c9613e3301.png)  
+### ->Aurdino UNO  
+![aurduino uno](https://user-images.githubusercontent.com/83585995/125559618-4ad57338-59f4-4f79-8b58-278c390250a4.png)
+
 
 ### 5.) BILL OF MATERIAL  
 ![BOM2](https://user-images.githubusercontent.com/83585995/125188242-c37de180-e250-11eb-8853-deaf42d8855c.png)
