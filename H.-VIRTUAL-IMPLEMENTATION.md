@@ -69,7 +69,11 @@
 
 ### -> Resistors   
 
-![resistor](https://user-images.githubusercontent.com/83585995/125557108-4fcd20fe-436b-4724-a6e0-bdd287297f55.png)
+![resistor](https://user-images.githubusercontent.com/83585995/125557108-4fcd20fe-436b-4724-a6e0-bdd287297f55.png)    
+
+### -> Breadboard    
+
+![bread](https://user-images.githubusercontent.com/83585995/125558331-e070f447-862b-4a5d-a036-93f9a7fda487.png)
 
 
 ### 5.) BILL OF MATERIAL 
