@@ -19,7 +19,7 @@
 ![slide switch](https://user-images.githubusercontent.com/83585995/125558956-74cc83a2-06e9-4c7e-a492-46a77a8e23c7.png)
 
 ### 5.) BILL OF MATERIAL 
-![BOM1](https://user-images.githubusercontent.com/83585995/125188216-a2b58c00-e250-11eb-900f-2e660b74b48b.png)
+![BOM1](https://user-images.githubusercontent.com/83585995/125560651-71e8d827-3873-4cc3-b5c5-b5a36947cfb5.png)
 
 ## SUB-SYSTEM:2
 ## DIRECTION/MOVEMENT OF ELEMENTS  
