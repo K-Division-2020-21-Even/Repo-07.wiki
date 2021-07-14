@@ -8,9 +8,11 @@
 
 ![ss1 flow](https://user-images.githubusercontent.com/83585995/124090801-cf102200-da72-11eb-9df6-e99481738e2a.jpg)
 ### 3.)CIRCUIT DIAGRAM    
-![ss1 circuit](https://user-images.githubusercontent.com/83585995/124090631-a38d3780-da72-11eb-916a-968f47bc8332.jpg)
+![ss1 circuit](https://user-images.githubusercontent.com/83585995/124090631-a38d3780-da72-11eb-916a-968f47bc8332.jpg)  
 
-### 4.) BILL OF MATERIAL 
+### 4.) ELECTRONIC COMPONENTS
+
+### 5.) BILL OF MATERIAL 
 ![BOM1](https://user-images.githubusercontent.com/83585995/125188216-a2b58c00-e250-11eb-900f-2e660b74b48b.png)
 
 ## SUB-SYSTEM:2
@@ -28,8 +30,10 @@
 ![floww2](https://user-images.githubusercontent.com/83585995/124102704-397a8f80-da7e-11eb-94c4-1eb18bdfef7d.png)
 
 ### 3.)CIRCUIT DIAGRAM    
-![movement dccircuit](https://user-images.githubusercontent.com/83585995/124144269-7019cf80-daa9-11eb-9925-bf3e4922016f.png)
-### 4.) BILL OF MATERIAL  
+![movement dccircuit](https://user-images.githubusercontent.com/83585995/124144269-7019cf80-daa9-11eb-9925-bf3e4922016f.png)   
+### 4.) ELECTRONIC COMPONENTS  
+
+### 5.) BILL OF MATERIAL  
 ![BOM2](https://user-images.githubusercontent.com/83585995/125188242-c37de180-e250-11eb-8853-deaf42d8855c.png)
 
 ***
@@ -47,9 +51,15 @@
 ![flow](https://user-images.githubusercontent.com/83585995/124020001-5e7feb80-da07-11eb-8407-48cd8cfb7fc7.png)   
  
 ### 3.)CIRCUIT DIAGRAM    
-![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)
+![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)   
+### 4.) ELECTRONIC COMPONENTS  
+### -> Push Button 
+![push button](https://user-images.githubusercontent.com/83585995/125556705-bdc4594c-5736-49b5-986a-14360915d469.png)  
+### ->Resistor 
+![resistor](https://user-images.githubusercontent.com/83585995/125556753-fcef73cd-5bee-4e79-bf56-0f3521476031.png)
 
-### 4.) BILL OF MATERIAL 
+
+### 5.) BILL OF MATERIAL 
 ![bom3](https://user-images.githubusercontent.com/83585995/125188293-fde77e80-e250-11eb-9ea4-2f67dfdaebe7.png)
 
 
