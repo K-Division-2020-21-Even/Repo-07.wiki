@@ -53,7 +53,7 @@
 ##  The finalized design is design: 1
 
   
-![IMG_20210621_151059](https://user-images.githubusercontent.com/83585995/122742052-3673e800-d2a3-11eb-8cab-0bb2668e0fa5.jpg) 
+![IMG_20210713_185956](https://user-images.githubusercontent.com/83585995/125603957-f5db913b-77df-4e98-9d01-11badbfb0270.jpg) 
 
 ## PRODUCT ARCHITECTURE:
 ### FUNCTION CLUSTERING-   
