@@ -10,7 +10,12 @@
 ### 3.)CIRCUIT DIAGRAM    
 ![ss1 circuit](https://user-images.githubusercontent.com/83585995/124090631-a38d3780-da72-11eb-916a-968f47bc8332.jpg)  
 
-### 4.) ELECTRONIC COMPONENTS
+### 4.) ELECTRONIC COMPONENTS  
+### -> Push Button 
+![push button](https://user-images.githubusercontent.com/83585995/125556705-bdc4594c-5736-49b5-986a-14360915d469.png)  
+### ->Resistor 
+![resistor](https://user-images.githubusercontent.com/83585995/125556753-fcef73cd-5bee-4e79-bf56-0f3521476031.png)
+
 
 ### 5.) BILL OF MATERIAL 
 ![BOM1](https://user-images.githubusercontent.com/83585995/125188216-a2b58c00-e250-11eb-900f-2e660b74b48b.png)
@@ -52,11 +57,19 @@
  
 ### 3.)CIRCUIT DIAGRAM    
 ![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)   
-### 4.) ELECTRONIC COMPONENTS  
-### -> Push Button 
-![push button](https://user-images.githubusercontent.com/83585995/125556705-bdc4594c-5736-49b5-986a-14360915d469.png)  
-### ->Resistor 
-![resistor](https://user-images.githubusercontent.com/83585995/125556753-fcef73cd-5bee-4e79-bf56-0f3521476031.png)
+### 4.) ELECTRONIC COMPONENTS     
+### ->Potentiometer  
+   
+![potentiometer](https://user-images.githubusercontent.com/83585995/125557085-52299267-85a0-462a-b750-8c0872cdf1af.png)  
+### ->Push Buttons  
+
+![push button](https://user-images.githubusercontent.com/83585995/125557095-b9493321-c07f-4f87-aa86-9af360241f02.png)  
+### -> Aurdino UNO
+![aurduino uno](https://user-images.githubusercontent.com/83585995/125557101-f6d84c33-2555-4112-8dc4-97af104f936a.png)    
+
+### -> Resistors   
+
+![resistor](https://user-images.githubusercontent.com/83585995/125557108-4fcd20fe-436b-4724-a6e0-bdd287297f55.png)
 
 
 ### 5.) BILL OF MATERIAL 
