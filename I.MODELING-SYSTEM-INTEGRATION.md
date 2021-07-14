@@ -20,4 +20,4 @@
 ![inetgrated circuit](https://user-images.githubusercontent.com/83585995/124729333-fb71e580-df2d-11eb-94b0-dddd1589bbb8.png)
  
 ## 4.) **BILL OF MATERIAL** 
-![BOM INTE](https://user-images.githubusercontent.com/83585995/125560723-84d88e3e-6fe5-4241-9e78-fa6d56106c48.png)
+![BOM INTE](https://user-images.githubusercontent.com/83585995/125560978-3167f1c4-51e1-4b81-b433-745f95853ce9.png)
