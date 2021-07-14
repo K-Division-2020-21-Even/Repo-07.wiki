@@ -14,8 +14,9 @@
 ### -> Push Button 
 ![push button](https://user-images.githubusercontent.com/83585995/125556705-bdc4594c-5736-49b5-986a-14360915d469.png)  
 ### ->Resistor 
-![resistor](https://user-images.githubusercontent.com/83585995/125556753-fcef73cd-5bee-4e79-bf56-0f3521476031.png)
-
+![resistor](https://user-images.githubusercontent.com/83585995/125556753-fcef73cd-5bee-4e79-bf56-0f3521476031.png)  
+### ->Slide Switch 
+![slide switch](https://user-images.githubusercontent.com/83585995/125558956-74cc83a2-06e9-4c7e-a492-46a77a8e23c7.png)
 
 ### 5.) BILL OF MATERIAL 
 ![BOM1](https://user-images.githubusercontent.com/83585995/125188216-a2b58c00-e250-11eb-900f-2e660b74b48b.png)
