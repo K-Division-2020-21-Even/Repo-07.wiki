@@ -64,7 +64,7 @@
 
 
 ### 2.) FLOWCHART   
-![flow](https://user-images.githubusercontent.com/83585995/124020001-5e7feb80-da07-11eb-8407-48cd8cfb7fc7.png)   
+![speed controll](https://user-images.githubusercontent.com/83634611/125620666-b7ec0a23-0d52-4f82-ab97-bd8925854ea9.png)  
  
 ### 3.)CIRCUIT DIAGRAM    
 ![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)   
