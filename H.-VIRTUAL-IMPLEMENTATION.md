@@ -36,7 +36,12 @@
 
 ### 3.)CIRCUIT DIAGRAM    
 ![movement dccircuit](https://user-images.githubusercontent.com/83585995/124144269-7019cf80-daa9-11eb-9925-bf3e4922016f.png)   
-### 4.) ELECTRONIC COMPONENTS  
+### 4.) ELECTRONIC COMPONENTS    
+### -> Breadboard    
+
+![bread](https://user-images.githubusercontent.com/83585995/125558331-e070f447-862b-4a5d-a036-93f9a7fda487.png)
+
+
 
 ### 5.) BILL OF MATERIAL  
 ![BOM2](https://user-images.githubusercontent.com/83585995/125188242-c37de180-e250-11eb-8853-deaf42d8855c.png)
@@ -57,7 +62,7 @@
  
 ### 3.)CIRCUIT DIAGRAM    
 ![speed circuit](https://user-images.githubusercontent.com/83585995/124139577-61311e00-daa5-11eb-88b1-ef639279510f.png)   
-### 4.) ELECTRONIC COMPONENTS     
+### 4.) ELECTRONIC COMPONENTS       
 ### ->Potentiometer  
    
 ![potentiometer](https://user-images.githubusercontent.com/83585995/125557085-52299267-85a0-462a-b750-8c0872cdf1af.png)  
