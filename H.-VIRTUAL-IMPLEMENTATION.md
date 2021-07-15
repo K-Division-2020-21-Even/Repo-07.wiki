@@ -88,6 +88,5 @@
 
 
 ### 5.) BILL OF MATERIAL 
-![bom3](https://user-images.githubusercontent.com/83585995/125188293-fde77e80-e250-11eb-9ea4-2f67dfdaebe7.png)
-
+![BOM3](https://user-images.githubusercontent.com/83585995/125723556-1e63cf6e-9b12-471b-bbcd-4d34ff06d12f.png)
 
