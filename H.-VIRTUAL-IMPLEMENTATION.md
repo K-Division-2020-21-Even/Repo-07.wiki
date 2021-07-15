@@ -5,8 +5,7 @@
 ![SWITCH](https://user-images.githubusercontent.com/83585995/124021336-119d1480-da09-11eb-825c-53fa06069a40.png)
 
 ### 2.)FLOWCHART    
-
-![ss1 flow](https://user-images.githubusercontent.com/83585995/124090801-cf102200-da72-11eb-9df6-e99481738e2a.jpg)
+![switch2 0](https://user-images.githubusercontent.com/83634611/125729266-d70a4af4-a6ea-47ab-b9d2-e4f301a9396d.png)
 ### 3.)CIRCUIT DIAGRAM    
 ![ss1 circuit](https://user-images.githubusercontent.com/83585995/124090631-a38d3780-da72-11eb-916a-968f47bc8332.jpg)  
 
