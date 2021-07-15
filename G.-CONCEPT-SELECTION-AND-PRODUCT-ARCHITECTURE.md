@@ -67,10 +67,11 @@
 
 ![subsystemlist](https://user-images.githubusercontent.com/83585995/122708298-7aea8e00-d279-11eb-80ee-57ede93b48bb.png)
 
-## INTERACTION DETAILS:-
+## INTERACTION DETAILS:-  
 
-![2inter](https://user-images.githubusercontent.com/83585995/122732860-4affb280-d29a-11eb-8a0b-85471e3fc74b.png)
+![INTER1](https://user-images.githubusercontent.com/83585995/125724789-21e5e73d-7423-4593-aa01-aa93bae189ee.png)  
 
-![inter 1](https://user-images.githubusercontent.com/83585995/122733257-a3cf4b00-d29a-11eb-8a8d-25e20481eafb.png)
+![INTER2](https://user-images.githubusercontent.com/83585995/125724807-78cd7bd8-3ebf-4da2-8d0a-dfe44976aec8.png) 
 
-![3 inter](https://user-images.githubusercontent.com/83585995/122732933-581ca180-d29a-11eb-9c91-5faa2d8a46a4.png)
+![INTER3](https://user-images.githubusercontent.com/83585995/125724820-df89bad7-dbd0-45b6-bcee-28d4d7e081c8.png)  
+
