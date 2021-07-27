@@ -6,7 +6,7 @@
 ### BACK VIEW:  
 
 ![back view](https://user-images.githubusercontent.com/83585995/125199664-dd391c00-e284-11eb-9763-f14a392772b2.png)  
-###SIDE VIEW:  
+### SIDE VIEW:  
 
 ![side view](https://user-images.githubusercontent.com/83585995/125199671-e0cca300-e284-11eb-94d5-97f2754d5e76.png)
 
