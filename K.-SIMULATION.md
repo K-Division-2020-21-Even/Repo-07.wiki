@@ -1,7 +1,6 @@
 # 3D MODELING SIMULATION :
 
 
-![Model GIF)(https://user-images.githubusercontent.com/83634611/127308182-5a625ffb-63c5-419d-bbf3-a62510e1142a.gif)
 
 # CIRCUIT SIMULATION: 
 
