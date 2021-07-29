@@ -8,7 +8,3 @@
 
 # IPT FILES OF 3D MODELING :   
 [sculptures (1).zip](https://github.com/K-Division-2020-21-Even/Repo-07/files/6892438/sculptures.1.zip)  
-
-# TINKER CAD FILE:  
-[TINKER CAD FILE](https://www.tinkercad.com/things/71ACRG7qdQv-integrated-circuit/editel?sharecode=yXS3BPtB0EdoErHd-5YpodAe3_Szp-DrnmGeeTOrHB8)
-
